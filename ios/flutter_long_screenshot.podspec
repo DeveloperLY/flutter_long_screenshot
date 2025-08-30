@@ -9,7 +9,7 @@ Pod::Spec.new do |s|
   s.description      = <<-DESC
 A Flutter plugin for capturing long screenshots of widgets without auto-scrolling, with support for PDF conversion and sharing.
                        DESC
-  s.homepage         = 'https://github.com/jay-benzatine/flutter_long_screenshot'
+  s.homepage         = 'https://github.com/jayfinava/flutter_long_screenshot'
   s.license          = { :file => '../LICENSE' }
   s.author           = { 'Jay Benzatine' => 'your-email@example.com' }
   s.source           = { :path => '.' }

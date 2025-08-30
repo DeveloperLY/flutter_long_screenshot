@@ -204,7 +204,7 @@ flutter run
 
 If you encounter any issues:
 
-1. Check the [example](https://github.com/jay-benzatine/flutter_long_screenshot/tree/main/example) directory
+1. Check the [example](https://github.com/jayfinava/flutter_long_screenshot/tree/main/example) directory
 2. Review the [README](README.md) for detailed documentation
 3. Open an issue on GitHub with detailed error information
 

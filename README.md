@@ -109,7 +109,7 @@ Add these keys to your `Info.plist`:
 
 ## Example
 
-Check out the [example](https://github.com/jay-benzatine/flutter_long_screenshot/tree/main/example) directory for a complete working example.
+Check out the [example](https://github.com/jayfinava/flutter_long_screenshot/tree/main/example) directory for a complete working example.
 
 ## Contributing
 

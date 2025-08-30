@@ -5,6 +5,21 @@ All notable changes to this project will be documented in this file.
 The format is based on [Keep a Changelog](https://keepachangelog.com/en/1.0.0/),
 and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.html).
 
+## [2.0.0] - 2024-12-19
+
+### Major Release
+
+- **Major version bump** - Incremented to version 2.0.0 for significant improvements
+- **Enhanced compatibility** - Updated to support latest Flutter 3.32.5 and Dart SDK
+- **Improved stability** - Better dependency management and platform support
+
+### Technical Improvements
+
+- **Latest Flutter support** - Optimized for Flutter 3.32.5
+- **Enhanced platform compatibility** - Better Android and iOS support
+- **Improved developer experience** - Cleaner codebase and better documentation
+- **Updated dependencies** - All dependencies aligned with latest stable versions
+
 ## [1.0.2] - 2024-12-19
 
 ### Fixed
